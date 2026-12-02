@@ -73,6 +73,8 @@ jobs:
                 color: #E8F0EC;
                 font-family: Arial, sans-serif;
                 text-align: center;
+                align-content: center;
+                height: 100vh;
               }
 
               .container {
@@ -82,7 +84,7 @@ jobs:
 
               h2 {
                 color: #B5E4CE;
-                font-size: 34px;
+                font-size: 3em;
                 font-weight: 700;
                 letter-spacing: 0.5px;
                 margin-bottom: 45px;
@@ -110,7 +112,7 @@ jobs:
 
               .card h1 {
                 color: #A9DCC2;
-                font-size: 21px;
+                font-size: 2em;
                 font-weight: 600;
                 margin: 0;
               }
