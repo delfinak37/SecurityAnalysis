@@ -51,6 +51,7 @@ jobs:
             marpteam/marp-cli \
             "7. ИСМУСЭ.md" --pptx --allow-local-files -o "output/7. ИСМУСЭ.pptx"
 
+      
       - name: Create presentation selection page
         run: |
           cat > dist/index.html <<'EOF'
@@ -61,37 +62,77 @@ jobs:
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>ИСМУСЭ — учебные материалы</title>
             <style>
+              * {
+                box-sizing: border-box;
+              }
+
               body {
                 margin: 0;
-                padding: 50px 20px;
-                background: #0B162A;
-                color: #F4F9FD;
+                padding: 65px 20px;
+                background: #F1F2F7;
+                color: #25283A;
                 font-family: Arial, sans-serif;
                 text-align: center;
               }
-              h1 { color: #49D7C3; }
+
               .container {
-                max-width: 700px;
+                max-width: 720px;
                 margin: 45px auto;
               }
+
+              h2 {
+                color: #292D45;
+                font-size: 34px;
+                font-weight: 700;
+                letter-spacing: 0.5px;
+                margin-bottom: 45px;
+              }
+
               .card {
                 display: block;
                 margin: 20px 0;
-                padding: 25px;
-                background: #14243C;
-                border-radius: 14px;
-                color: #F4F9FD;
+                padding: 25px 28px;
+                background: #FFFFFF;
+                border: 1px solid #DDE0EC;
+                border-left: 5px solid #7165B5;
+                border-radius: 12px;
+                color: #353951;
                 text-decoration: none;
-                transition: background 0.2s;
+                box-shadow: 0 4px 14px rgba(39, 43, 73, 0.06);
+                transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
               }
-              .card:hover { background: #1C314C; }
-              .card h2 { color: #49D7C3; }
-              p { color: #AFC0D0; }
+
+              .card:hover {
+                transform: translateY(-3px);
+                border-left-color: #4F86C6;
+                box-shadow: 0 8px 22px rgba(39, 43, 73, 0.12);
+              }
+
+              .card h1 {
+                color: #4F5680;
+                font-size: 21px;
+                font-weight: 600;
+                margin: 0;
+              }
+
+              @media (max-width: 600px) {
+                body {
+                  padding: 35px 16px;
+                }
+
+                h2 {
+                  font-size: 28px;
+                }
+
+                .card h1 {
+                  font-size: 18px;
+                }
+              }
             </style>
           </head>
           <body>
             <div class="container">
-              <h2>«SecurityAnalysis»</</h2>
+              <h2>«SecurityAnalysis»</h2>
 
               <a class="card" href="lab3.html">
                 <h1>3. Анализ эффективности СЗИ</h1>
@@ -104,6 +145,7 @@ jobs:
           </body>
           </html>
           EOF
+
 
       - name: Save PPTX to repository
         run: |
