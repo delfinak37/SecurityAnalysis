@@ -91,14 +91,14 @@ jobs:
           </head>
           <body>
             <div class="container">
-              <h1>Презентации по курсу «SecurityAnalysis»</</h1>
+              <h2>«SecurityAnalysis»</</h2>
 
               <a class="card" href="lab3.html">
-                <h2>3. Анализ эффективности СЗИ</h2>
+                <h1>3. Анализ эффективности СЗИ</h1>
               </a>
 
               <a class="card" href="lab7.html">
-                <h2>7. Защита курса</h2>
+                <h1>7. Защита курса</h1>
               </a>
             </div>
           </body>
