@@ -7,7 +7,6 @@ on:
     paths:
       - '3. ИСМУСЭ.md'
       - '7. ИСМУСЭ.md'
-      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
